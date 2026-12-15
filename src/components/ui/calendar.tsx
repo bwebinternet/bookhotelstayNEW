@@ -21,36 +21,30 @@ function Calendar({
       classNames={{
         months: "flex flex-col sm:flex-row space-y-4 sm:space-x-4 sm:space-y-0",
         month: "space-y-4",
-        month_caption: "flex justify-center pt-1 relative items-center h-10",
+        month_caption: "flex justify-between items-center px-1 py-2",
         caption_label: "text-sm font-medium text-gray-900",
         nav: "flex items-center gap-1",
         button_previous: cn(
           buttonVariants({ variant: "outline" }),
-          "h-7 w-7 bg-transparent p-0 opacity-50 hover:opacity-100 absolute left-1 top-1/2 -translate-y-1/2 z-10 cursor-pointer"
+          "h-7 w-7 bg-white border border-gray-200 p-0 hover:bg-gray-100 hover:opacity-100 rounded-md flex items-center justify-center"
         ),
         button_next: cn(
           buttonVariants({ variant: "outline" }),
-          "h-7 w-7 bg-transparent p-0 opacity-50 hover:opacity-100 absolute right-1 top-1/2 -translate-y-1/2 z-10 cursor-pointer"
+          "h-7 w-7 bg-white border border-gray-200 p-0 hover:bg-gray-100 hover:opacity-100 rounded-md flex items-center justify-center"
         ),
-        month_grid: "w-full border-collapse space-y-1",
+        month_grid: "w-full border-collapse",
         weekdays: "flex",
-        weekday:
-          "text-gray-500 rounded-md w-9 font-normal text-[0.8rem]",
+        weekday: "text-gray-500 rounded-md w-9 font-normal text-[0.8rem] text-center",
         week: "flex w-full mt-2",
-        day: "h-9 w-9 text-center text-sm p-0 relative [&:has([aria-selected].day-range-end)]:rounded-r-md [&:has([aria-selected].day-outside)]:bg-blue-50 [&:has([aria-selected])]:bg-blue-50 first:[&:has([aria-selected])]:rounded-l-md last:[&:has([aria-selected])]:rounded-r-md focus-within:relative focus-within:z-20",
+        day: "h-9 w-9 text-center text-sm p-0 relative focus-within:relative focus-within:z-20",
         day_button: cn(
           buttonVariants({ variant: "ghost" }),
-          "h-9 w-9 p-0 font-normal aria-selected:opacity-100 cursor-pointer"
+          "h-9 w-9 p-0 font-normal hover:bg-gray-100 rounded-md"
         ),
-        range_end: "day-range-end",
-        selected:
-          "bg-blue-600 text-white hover:bg-blue-600 hover:text-white focus:bg-blue-600 focus:text-white",
-        today: "bg-gray-100 text-gray-900",
-        outside:
-          "day-outside text-gray-400 opacity-50 aria-selected:bg-blue-50 aria-selected:text-gray-400 aria-selected:opacity-30",
-        disabled: "text-gray-400 opacity-50",
-        range_middle:
-          "aria-selected:bg-blue-50 aria-selected:text-blue-900",
+        selected: "bg-blue-600 text-white hover:bg-blue-600 hover:text-white focus:bg-blue-600 focus:text-white rounded-md",
+        today: "bg-gray-100 text-gray-900 rounded-md",
+        outside: "text-gray-400 opacity-50",
+        disabled: "text-gray-400 opacity-50 cursor-not-allowed",
         hidden: "invisible",
         ...classNames,
       }}
